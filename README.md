@@ -66,7 +66,7 @@ A cloud-native Product Catalog application built with **React, Flask, and Postgr
 - Loki & Promtail Centralized Logging
 - Rolling Updates & Health Probes
 
-🔗 **Repository:** https://github.com/anusree-ux/product-catelog-app
+🔗 Repository: https://github.com/anusree-ux/product-catelog-app
 ---
 ### Log Monitoring & Alerting Platform
 
